@@ -1,0 +1,29 @@
+﻿<Window x:Class="TriVi.Practice"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TriVi"
+        mc:Ignorable="d"
+        Title="Practice" Height="350" Width="300">
+	<Grid>
+		<Label Content="Select subject" HorizontalAlignment="Center" Margin="10,10,0,0" VerticalAlignment="Top"/>
+		<ComboBox x:Name="SubjectCmbbx" HorizontalAlignment="Center" Margin="10,40,0,0" VerticalAlignment="Top" Width="120" SelectionChanged="SubjectCmbbx_SelectionChanged"/>
+
+
+		<Label Content="Not selected tags:" HorizontalAlignment="Left" Margin="10,80,0,0" VerticalAlignment="Top"/>
+		<Label Content="Selected tags:" HorizontalAlignment="Right" Margin="0,80,15,0" VerticalAlignment="Top"/>
+
+		<ListBox x:Name="UnusedTagsList" MinHeight="30" MaxHeight="100" Width="100" SelectionMode="Multiple" Margin="10,110,0,0" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+		<ListBox x:Name="UsedTagsList" MinHeight="30" MaxHeight="100" Width="100" SelectionMode="Multiple" Margin="10,110,10,0" HorizontalAlignment="Right" VerticalAlignment="Top"/>
+
+		<Button x:Name="AddSelectionBtn" Content=">>>>" HorizontalAlignment="Center" Margin="0,110,0,0" VerticalAlignment="Top" Click="AddSelectionBtn_Click"/>
+		<Button x:Name="RemoveSelectionBtn" Content="&lt;&lt;&lt;&lt;" HorizontalAlignment="Center" Margin="0,140,0,0" VerticalAlignment="Top" Click="RemoveSelectionBtn_Click"/>
+		<Button x:Name="StartQuizBtn" Content="Begin!" Margin="0,220,0,0" HorizontalAlignment="Center" VerticalAlignment="Top" Click="StartQuizBtn_Click"/>
+		<Label Content="OR" HorizontalAlignment="Center" Margin="0,250,0,0" VerticalAlignment="Top"/>
+		<Button x:Name="SelectSpecificBtn" Content="Select specific quizes" HorizontalAlignment="Center" Margin="0,280,0,0" VerticalAlignment="Top" Click="SelectSpecificBtn_Click"/>
+
+
+
+	</Grid>
+</Window>

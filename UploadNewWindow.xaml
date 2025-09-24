@@ -1,0 +1,36 @@
+﻿<Window x:Class="TriVi.UploadNewWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TriVi"
+        mc:Ignorable="d"
+        Title="Upload New" Height="450" Width="800">
+	<Grid>
+		<Grid.ColumnDefinitions>
+			<ColumnDefinition Width="40*" />
+			<ColumnDefinition Width="55*" />
+		</Grid.ColumnDefinitions>
+		<Grid.RowDefinitions>
+			<RowDefinition Height="90*" />
+			<RowDefinition Height="11*" />
+		</Grid.RowDefinitions>
+		<Image x:Name="ImagePreview" Margin="0,0,0,0" IsEnabled="False" Grid.Row="0" Grid.Column="1"/>
+		<Label Content="Subject:" HorizontalAlignment="Left" Margin="40,40,0,0" VerticalAlignment="Top"/>
+		<TextBox x:Name="SubjectCategoryTxtbx" HorizontalAlignment="Left" Margin="40,70,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+
+		<Label Content="Name (For the file)" HorizontalAlignment="Left" Margin="180,40,0,0" VerticalAlignment="Top"/>
+		<TextBox x:Name="NameTxtbx" HorizontalAlignment="Left" Margin="180,70,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+
+		<Label x:Name="UploadedImageLabel" Content="Uploaded image:" HorizontalAlignment="Left" Margin="40,110,0,0" VerticalAlignment="Top"/>
+		<Button x:Name="UploadImageBtn" Content="Upload image" HorizontalAlignment="Left" Margin="40,140,0,0" VerticalAlignment="Top" Click="UploadImageBtn_Click"/>
+
+		<Label Content="Semicolon separated tags (Eg: sceletus; musculus)" HorizontalAlignment="Left" Margin="40,170,0,0" VerticalAlignment="Top"/>
+		<TextBox x:Name="TagsTxtbx" HorizontalAlignment="Left" Margin="40,200,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="280"/>
+
+		<Label Content="List the solutions below (line by line)" HorizontalAlignment="Left" Margin="40,230,0,0" VerticalAlignment="Top"/>
+		<TextBox x:Name="SolutionsTxtbx" HorizontalAlignment="Left" Margin="40,250,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="280" Height="130" AcceptsReturn="True"/>
+		<Button x:Name="SaveBtn" Content="Save" HorizontalAlignment="Center" Margin="0,0,0,25" VerticalAlignment="Bottom" Click="SaveBtn_Click" Grid.Row="1"/>
+		<Label x:Name="SavedLabel" Content="" HorizontalAlignment="Center" Margin="0,0,0,0" VerticalAlignment="Bottom" Grid.Row="1"/>
+	</Grid>
+</Window>

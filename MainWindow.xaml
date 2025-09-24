@@ -1,0 +1,15 @@
+﻿<Window x:Class="TriVi.MainWindow"
+		xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+		xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+		xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+		xmlns:local="clr-namespace:TriVi"
+		mc:Ignorable="d"
+		Title="TriVi" Height="450" Width="800">
+	<Grid>
+		<Label Content="Veni, vidi, vici" HorizontalAlignment="Center" Margin="0,40,0,0" VerticalAlignment="Top" FontSize="50" FontFamily="Times New Roman"/>
+		<Button Content="Upload new" HorizontalAlignment="Left" Margin="40,160,0,0" Padding="4" VerticalAlignment="Top" x:Name="UploadNewBtn" Click="UploadNewBtn_Click"/>
+		<Button Content="Check or modify" HorizontalAlignment="Left" Margin="40,190,0,0" Padding="4" VerticalAlignment="Top" x:Name="EditQuizBtn" Click="EditQuizBtn_Click"/>
+		<Button Content="Practice" HorizontalAlignment="Left" Margin="40,220,0,0" Padding="4" VerticalAlignment="Top" x:Name="PracticeBtn" Click="PracticeBtn_Click"/>
+	</Grid>
+</Window>
